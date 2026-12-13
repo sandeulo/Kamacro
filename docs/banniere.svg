@@ -19,13 +19,15 @@
 
   <!-- icône -->
   <g transform="translate(90,92)">
-    <rect width="156" height="156" rx="38" fill="url(#acc)"/>
-    <path d="M52 34 L52 120 L74 100 L90 134 L106 127 L90 94 L120 94 Z" fill="#FFFFFF"/>
-    <path d="M118 30 L104 62 L116 62 L108 88 L132 52 L119 52 L128 30 Z" fill="#F7D14F"/>
+    <rect width="156" height="156" rx="38" fill="#2B2A45"/>
+    <rect width="156" height="156" rx="38" fill="none" stroke="#7C6CFF" stroke-opacity="0.5" stroke-width="2"/>
+    <path d="M45 51 A23 23 0 0 1 69 28" fill="none" stroke="#4FC3F7" stroke-width="10" stroke-linecap="round"/>
+    <path d="M29 51 A40 40 0 0 1 69 12" fill="none" stroke="#8E7EFF" stroke-width="10" stroke-linecap="round"/>
+    <path d="M69 51 L69 125 L86 108 L99 134 L112 129 L98 103 L122 103 Z" fill="#FFFFFF"/>
   </g>
 
   <!-- texte -->
-  <text x="290" y="160" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#ECEDF4">MacroPaste</text>
+  <text x="290" y="160" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="#ECEDF4">Kliq</text>
   <text x="293" y="208" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="27" fill="#B9BDD0">Macros souris &amp; clavier, simples et légères</text>
 
   <!-- étiquettes -->
