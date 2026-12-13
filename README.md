@@ -3,21 +3,21 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sandeulo/Kliq/releases/latest/download/Kliq.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Kliq.exe-7C6CFF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
+  <a href="https://github.com/sandeulo/Kliq/releases/latest/download/Kliq.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Kliq.exe-5F5BEA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sandeulo/Kliq/releases/latest"><img src="https://img.shields.io/github/v/release/sandeulo/Kliq?label=version&color=7C6CFF&style=flat-square" alt="Version"></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-4FC3F7?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 | 11">
-  <img src="https://img.shields.io/badge/installation-aucune-3DDC97?style=flat-square" alt="Aucune installation">
-  <img src="https://img.shields.io/badge/taille-~300%20Ko-FFB84D?style=flat-square" alt="~300 Ko">
-  <img src="https://img.shields.io/badge/langue-fran%C3%A7ais-E07BF0?style=flat-square" alt="Français">
+  <a href="https://github.com/sandeulo/Kliq/releases/latest"><img src="https://img.shields.io/github/v/release/sandeulo/Kliq?label=version&color=5F5BEA&style=flat-square" alt="Version"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-60A5FA?style=flat-square&logo=windows&logoColor=white" alt="Windows 10 | 11">
+  <img src="https://img.shields.io/badge/installation-aucune-34D399?style=flat-square" alt="Aucune installation">
+  <img src="https://img.shields.io/badge/taille-~500%20Ko-FBBF24?style=flat-square" alt="~500 Ko">
+  <img src="https://img.shields.io/badge/langue-fran%C3%A7ais-8B5CF6?style=flat-square" alt="Français">
 </p>
 
 <p align="center">
   <b>Un bouton de souris ou une touche → une suite d'actions faite à ta place.</b><br>
   Exemple : <code>Souris 4</code> → clic sur la zone de message → <code>Ctrl + V</code> → <code>Entrée</code>.
-  <br><sub>Anciennement <i>MacroPaste</i> : même app, nouveau nom. Les mises à jour arrivent toutes seules.</sub>
+  <br><sub>Anciennement <i>MacroPaste</i> : même app, nouveau nom et nouvelle interface. Les mises à jour arrivent toutes seules.</sub>
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
     </td>
     <td width="33%" valign="top">
       <h3>🪶 Léger</h3>
-      Un seul fichier de ~300 Ko, rien à installer. Il se range près de l'horloge et se fait oublier.
+      Un seul fichier de ~500 Ko, rien à installer. Il se range près de l'horloge et se fait oublier.
     </td>
     <td width="33%" valign="top">
       <h3>🔄 Toujours à jour</h3>
@@ -190,7 +190,7 @@ La croix garde l'app en arrière-plan (les macros restent actives). Pour quitter
 ---
 
 <p align="center">
-  <a href="https://github.com/sandeulo/Kliq/releases/latest/download/Kliq.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20la%20derni%C3%A8re%20version-7C6CFF?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
+  <a href="https://github.com/sandeulo/Kliq/releases/latest/download/Kliq.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger%20la%20derni%C3%A8re%20version-5F5BEA?style=for-the-badge&logo=windows&logoColor=white" alt="Télécharger"></a>
   <br><br>
   <sub>Windows 10 / 11 · aucune installation · <a href="https://github.com/sandeulo/Kliq/releases">historique des versions</a></sub>
 </p>
